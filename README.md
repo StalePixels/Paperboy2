@@ -4,11 +4,21 @@ A mod for the ZX Spectrum Next of the Spectrum game Paperboy 2, by D. Perry and 
 
 <img src="docs/screenshots/loading.png" width="256" height="192" alt="The loading screen"> <img src="docs/screenshots/driveway.png" width="256" height="192" alt="A driveway with a pram and a dustbin"> <img src="docs/screenshots/dog.png" width="256" height="192" alt="The dog at the wooden house">
 
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Paperboy 2 Enhancer](https://spun.nextbestnetwork.com/catalogue/btkaje). On a Next with SPUN:
+
+```
+.spun get btkaje
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/btkaje/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/paperboy_2](https://www.stalepixels.com/dev/spooge/paperboy_2/).
+
 ## Start it
 
 Open `Paperboy2.nex` in the NextZXOS Browser. The first run downloads the original disk image through the Next's WiFi and saves it as `Paperboy2-SideB(Spectrum).dsk`, beside the NEX. Later runs need no network. You can also put the file there yourself. The program checks its size and its CRC32 at each start, and never writes over a file that is on the card.
 
-The title stays, with the tune, until you press a key. Then 1 is the paper girl and 2 the paper boy.
+The title stays until you press a key or the tune ends. Then 1 is the paper girl and 2 the paper boy.
 
 ## Controls
 
