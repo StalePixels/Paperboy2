@@ -1,0 +1,44 @@
+{
+ "regions": [
+  {"name": "game", "page": 48, "first": "0x6000",
+   "pieces": [{"file": 1, "offset": 14336, "length": 6144},
+              {"file": 1, "offset": 22784, "length": 6144},
+              {"file": 1, "offset": 31232, "length": 6144},
+              {"file": 1, "offset": 39680, "length": 6144},
+              {"file": 1, "offset": 48128, "length": 6144},
+              {"file": 1, "offset": 56576, "length": 6144},
+              {"file": 1, "offset": 65024, "length": 4096}]},
+  {"name": "panel", "page": 53, "first": "0x4000",
+   "pieces": [{"file": 1, "offset": 69120, "length": 2048},
+              {"file": 1, "offset": 73472, "length": 4864}]}
+ ],
+ "groups": [
+  {"name": "game", "region": "game", "page": 54, "pages": 15, "pictures": ["tiles", "sprites", "girl", "parts"]},
+  {"name": "panel", "region": "panel", "page": 69, "pages": 6, "pictures": ["panel"]}
+ ],
+ "sets": [
+  {"name": "world", "first": 0, "count": 256},
+  {"name": "things", "first": 0, "count": 256},
+  {"name": "panel", "first": 0, "count": 256}
+ ],
+ "pictures": [
+  {"id": "tiles/0", "region": "game", "address": "0x6300", "kind": "font", "width_bytes": 2, "height": 16, "count": 32, "sets": ["world"]},
+  {"id": "tiles/1", "region": "game", "address": "0x6700", "kind": "font", "width_bytes": 2, "height": 16, "count": 32, "sets": ["world"]},
+  {"id": "tiles/2", "region": "game", "address": "0x6B00", "kind": "font", "width_bytes": 2, "height": 16, "count": 32, "sets": ["world"]},
+  {"id": "tiles/3", "region": "game", "address": "0x6F00", "kind": "font", "width_bytes": 2, "height": 16, "count": 32, "sets": ["world"]},
+  {"id": "tiles/4", "region": "game", "address": "0x7300", "kind": "font", "width_bytes": 2, "height": 16, "count": 32, "sets": ["world"]},
+  {"id": "tiles/5", "region": "game", "address": "0x7700", "kind": "font", "width_bytes": 2, "height": 16, "count": 32, "sets": ["world"]},
+  {"id": "tiles/6", "region": "game", "address": "0x7B00", "kind": "font", "width_bytes": 2, "height": 16, "count": 32, "sets": ["world"]},
+  {"id": "tiles/7", "region": "game", "address": "0x7F00", "kind": "font", "width_bytes": 2, "height": 16, "count": 32, "sets": ["world"]},
+  {"id": "sprites/0", "region": "game", "address": "0x8800", "kind": "font", "width_bytes": 3, "height": 24, "count": 14, "sets": ["things"]},
+  {"id": "sprites/1", "region": "game", "address": "0x8BF0", "kind": "font", "width_bytes": 3, "height": 24, "count": 14, "sets": ["things"]},
+  {"id": "sprites/2", "region": "game", "address": "0x8FE0", "kind": "font", "width_bytes": 3, "height": 24, "count": 14, "sets": ["things"]},
+  {"id": "sprites/3", "region": "game", "address": "0x93D0", "kind": "font", "width_bytes": 3, "height": 24, "count": 11, "sets": ["things"]},
+  {"id": "girl/ride", "region": "game", "address": "0xEEC8", "kind": "font", "width_bytes": 3, "height": 24, "count": 10, "sets": ["things"]},
+  {"id": "girl/face", "region": "game", "address": "0xF1B5", "kind": "bitmap", "width_bytes": 6, "height": 48, "sets": ["panel"]},
+  {"id": "parts/pieces", "region": "game", "address": "0xC300", "kind": "font", "width_bytes": 2, "height": 16, "count": 9, "sets": ["panel"]},
+  {"id": "parts/title", "region": "game", "address": "0xC151", "kind": "bitmap", "width_bytes": 17, "height": 19, "sets": ["world"]},
+  {"id": "panel/screen", "region": "panel", "address": "0x4000", "kind": "screen", "sets": ["panel"]}
+ ],
+ "data": []
+}

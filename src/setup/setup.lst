@@ -1,0 +1,9 @@
+setup.c
+../sound/effects.c
+../../lib/gitinit2gameshit/src/layer2/sp_l2_256_clip_set.c
+../../lib/gitinit2gameshit/src/sprite/sp_spr_clip_set.c
+../../lib/gitinit2gameshit/src/sprite/sp_spr_hide_all.c
+../../lib/gitinit2gameshit/src/sprite/sp_spr_transparency_set.c
+../../lib/gitinit2gameshit/src/tilemap/sp_tmap_transparency_set.c
+../../lib/gitinit2gameshit/src/tilemap/sp_tmap_clip_set.c
+../../lib/gitinit2gameshit/src/sprite/sp_spr_layers_set.c

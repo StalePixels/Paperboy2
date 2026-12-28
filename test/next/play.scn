@@ -1,0 +1,12 @@
+# The program and the original on the card, from NextZXOS. play.sh starts it,
+# with the number of seconds, and play.lua presses the keys and writes what it reads.
+put $PB_NEX /pb/Paperboy2.nex
+put $PB_DSK /pb/PB.DSK
+put /$PINESY_HARNESS_PROBE /pb/probe.txt
+autostart .cd "/pb"
+autostart MOVE "PB.DSK" TO "Paperboy2-SideB(Spectrum).dsk"
+autostart .nexload Paperboy2.nex
+no-network
+mame -nothrottle -sound none
+seconds PB_SECONDS
+timeout 170
